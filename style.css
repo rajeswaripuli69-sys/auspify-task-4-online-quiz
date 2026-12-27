@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #f5f3ff);
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  text-align: center;
+  padding: 30px 15px;
+  background: #312e81;
+  color: white;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #c7d2fe;
+}
+
+.container {
+  width: 90%;
+  max-width: 650px;
+  margin: 45px auto;
+  flex: 1;
+}
+
+.quiz-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(30, 41, 59, 0.12);
+}
+
+.quiz-card h2 {
+  margin-bottom: 18px;
+  color: #312e81;
+}
+
+.quiz-card p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #3730a3;
+  transform: translateY(-2px);
+}
+
+.quiz-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 9px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  margin-bottom: 28px;
+  overflow: hidden;
+}
+
+#progress {
+  height: 100%;
+  width: 10%;
+  background: #4f46e5;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.option {
+  width: 100%;
+  text-align: left;
+  background: #f1f5f9;
+  color: #1e293b;
+  border: 2px solid transparent;
+}
+
+.option:hover {
+  background: #e0e7ff;
+  color: #312e81;
+}
+
+.option.selected {
+  background: #e0e7ff;
+  border-color: #4f46e5;
+  color: #312e81;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.secondary {
+  background: #64748b;
+}
+
+.secondary:hover {
+  background: #475569;
+}
+
+.result-card {
+  text-align: center;
+}
+
+.result-card h1 {
+  font-size: 48px;
+  color: #4f46e5;
+  margin: 18px 0;
+}
+
+.result-card h3 {
+  color: #059669;
+  margin-bottom: 18px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #475569;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 25px auto;
+  }
+
+  .quiz-card {
+    padding: 22px 17px;
+  }
+
+  .header h1 {
+    font-size: 27px;
+  }
+
+  button {
+    padding: 12px 15px;
+  }
+
+  .quiz-top {
+    font-size: 12px;
+  }
+}
